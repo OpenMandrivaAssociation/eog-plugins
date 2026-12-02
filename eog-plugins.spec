@@ -1,10 +1,10 @@
 Summary:	Plugins for the Eye of GNOME image viewer
 Name:		eog-plugins
 Version:	44.1
-Release:	7
+Release:	8
 License:	GPLv2+
 Group:		Graphical desktop/GNOME
-Url:		https://www.gnome.org/projects/eog/
+Url:		https://wiki.gnome.org/Apps/EyeOfGnome/Plugins
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/eog-plugins/44/%{name}-%{version}.tar.xz
 
 BuildRequires:  meson
